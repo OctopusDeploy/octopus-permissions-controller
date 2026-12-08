@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.2](https://github.com/OctopusDeploy/octopus-permissions-controller/compare/v1.3.1...v1.3.2) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** Bump Go and dependencies with known vulnerabilities ([#104](https://github.com/OctopusDeploy/octopus-permissions-controller/issues/104)) ([514fe76](https://github.com/OctopusDeploy/octopus-permissions-controller/commit/514fe763ab5fd9030e6a28b250e6673bdc23bfee))
+
 ## [1.3.1](https://github.com/OctopusDeploy/octopus-permissions-controller/compare/v1.3.0...v1.3.1) (2026-10-21)
 
 
