@@ -947,7 +947,7 @@ spec:
           value: ""
         - name: TARGET_NAMESPACE_REGEX
           value: ""
-        image: octopusdeploy/octopus-permissions-controller:v1.3.2
+        image: octopusdeploy/octopus-permissions-controller:v1.3.3
         livenessProbe:
           httpGet:
             path: /healthz

@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.3](https://github.com/OctopusDeploy/octopus-permissions-controller/compare/v1.3.2...v1.3.3) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** Bump Go to 1.26.12 and golang.org/x/net to 0.64.0 ([#113](https://github.com/OctopusDeploy/octopus-permissions-controller/issues/113)) ([9086495](https://github.com/OctopusDeploy/octopus-permissions-controller/commit/9086495f15019b6dad1a577a183b5034d5c5c630))
+
 ## [1.3.2](https://github.com/OctopusDeploy/octopus-permissions-controller/compare/v1.3.1...v1.3.2) (2026-12-08)
 
 
